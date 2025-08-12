@@ -1,4 +1,6 @@
 # Repository Workflow and Release Process
+**Last Updated:** 2025-08-12
+**Maintainer:** VKx64
 
 This document outlines the complete development and release workflow for the Farely project. Following this process ensures code quality, stability, and a controlled path to production.
 
