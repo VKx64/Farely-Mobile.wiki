@@ -1,7 +1,7 @@
 # Repository Workflow and Release Process
 **Last Updated:** 2025-08-12
 
-**Maintainer:** VKx64
+**Maintainer:** Billy
 
 
 This guide explains the development and release workflow for the Farily project. Following this ensures code quality, stability, and a controlled path to production.
