@@ -1,7 +1,9 @@
 # Farely Documentation
-**Last Updated:** 2025-08-18
+**Last Updated:** 2025-08-18  
 
-**Maintainer:** Billy
+**Maintainer:** Billy  
+
+---
 
 ## Introduction
 This document outlines the functional and technical requirements for the **Farely** mobile application.  
@@ -36,8 +38,8 @@ As a user, I want to select between logging in or registering, so that I can pro
 - Tapping **Sign Up** → navigate to Registration screen  
 
 **Acceptance Criteria:**
-- On app launch, display **Log In** and **Sign Up** buttons
-- Tap **Log In** → redirect to Login screen
+- On app launch, display **Log In** and **Sign Up** buttons  
+- Tap **Log In** → redirect to Login screen  
 - Tap **Sign Up** → redirect to Registration screen  
 
 ---
@@ -114,4 +116,28 @@ As a user, I want to log in with email/password, so that I can securely access m
 
 ---
 
+### 6. Forgot Password
+**User Story:**  
+As a user, I want to recover my account by entering my registered email or mobile number, so that I can reset my password securely.  
 
+**Technical Requirements:**
+- Input field for the registered email address or mobile number  
+- **Send Code** button to initiate password recovery  
+- If email is entered:  
+  - Send a verification code to the registered email  
+  - Provide an input field for entering the verification code  
+  - Include a **Resend Code** option  
+- If mobile number is entered:  
+  - Send an OTP to the registered mobile number  
+  - Provide an input field for entering the OTP  
+  - Include a **Resend OTP** option  
+- Upon successful verification, automatically authenticate the user and redirect them to the dashboard  
+
+**Acceptance Criteria:**
+- Given a valid email → user receives a verification code and can enter it  
+- Given a valid mobile number → user receives an OTP and can enter it  
+- If the entered code/OTP is valid → authenticate the user and redirect to the dashboard  
+- If the entered code/OTP is invalid or expired → display an error message  
+- Once authenticated → user has full access to their account without needing to reset their password  
+
+---
